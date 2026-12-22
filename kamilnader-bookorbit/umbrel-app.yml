@@ -28,9 +28,9 @@ environment:
     note: Your time zone, for example Europe/Ljubljana.
 category: files
 name: BookOrbit
-version: "3.12.0"
+version: "3.13.0"
 tagline: Your self-hosted library for ebooks, comics and audiobooks
-icon: https://raw.githubusercontent.com/bookorbit/bookorbit/v3.12.0/docs/images/bookorbit-icon.png
+icon: https://raw.githubusercontent.com/bookorbit/bookorbit/v3.13.0/docs/images/bookorbit-icon.png
 description: >-
   First-run setup: open BookOrbit, paste the password Umbrel shows for this app into the Setup token field, then create your own admin account with your own password.
 
@@ -43,23 +43,20 @@ description: >-
 
   Coming from BookLore? BookOrbit includes a guided migration.
 releaseNotes: >-
-  BookOrbit 3.12.0 brings five upstream releases (3.8 to 3.12). Highlights:
+  Highlights in BookOrbit 3.13.0:
 
 
-  - Linked editions: group copies of the same book as editions of one work, counted once in totals.
+  - Rebuilt dashboard with on-page editing, plus new Library and My Reading statistics tabs.
 
-  - Story guides and read-aloud can be queued from the library grid and shared between copies.
+  - Magazines, ordered by issue date, and series sorted by publication date.
 
-  - Import highlights and notes from a file; page notes in the comic and DjVu reader; half-star personal ratings.
+  - Page bookmarks in the PDF reader, and PDF covers that no longer come out blank when fonts are missing.
 
-  - Read-only library option for collections on network shares.
+  - CAWPILE ratings, and typed questions about the story in reading help.
 
-  - Book requests: release covers, series and narrators in the picker, uploading files to close a request, and audiobooks and comics filed under their own download categories.
+  - Rebuilt notifications panel.
 
-  - Faster library scans and quick search, plus many reader, metadata, KOReader and Hardcover sync fixes.
-
-
-  This package update also sets the encryption key BookOrbit needs before you can save an AI provider key in Settings, AI.
+  - Faster listings and statistics on large libraries, plus many reader, audiobook and KOReader sync fixes.
 
 
   Full release notes: https://github.com/bookorbit/bookorbit/releases
@@ -70,7 +67,7 @@ repo: https://github.com/bookorbit/bookorbit
 support: https://github.com/kamilnader/umbrel-app-store/issues
 port: 2665
 gallery:
-  - https://raw.githubusercontent.com/bookorbit/bookorbit/v3.12.0/docs/images/dashboard-overview.png
+  - https://raw.githubusercontent.com/bookorbit/bookorbit/v3.13.0/docs/images/dashboard-overview.png
 path: ""
 defaultUsername: ""
 deterministicPassword: true
